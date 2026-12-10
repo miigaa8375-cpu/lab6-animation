@@ -650,3 +650,39 @@ textarea.form-input {
 .flip-check:checked ~ .flip-btn .back-text {
   display: inline;
 }
+
+
+.feedback-card {
+  margin-bottom: 24px;
+}
+.feedback-description {
+  color: var(--muted);
+  margin-top: -6px;
+}
+.feedback-card .form-field {
+  margin-bottom: 16px;
+}
+.field-error {
+  display: block;
+  min-height: 20px;
+  color: #dc2626;
+  font-size: 13px;
+}
+.form-input.invalid {
+  border-color: #dc2626;
+  outline-color: #dc2626;
+}
+.form-input.valid {
+  border-color: #16a34a;
+}
+.form-status {
+  min-height: 24px;
+  margin: 8px 0 0;
+  font-weight: 500;
+}
+.form-status.success {
+  color: #16a34a;
+}
+.form-status.error {
+  color: #dc2626;
+}
