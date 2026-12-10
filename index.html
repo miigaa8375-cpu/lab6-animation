@@ -12,7 +12,7 @@
     rel="stylesheet"
   >
 
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css">\n  <script src="js/algorithms.js" defer></script>\n  <script src="js/validators.js" defer></script>\n  <script src="js/app.js" defer></script>
 </head>
 
 <body>
@@ -349,6 +349,39 @@
       </table>
     </section>
   </main>
+
+
+    <section id="feedback" class="card feedback-card" aria-labelledby="feedback-title">
+      <h2 id="feedback-title" class="section-title">Санал хүсэлт илгээх</h2>
+      <p class="feedback-description">Доорх талбаруудыг бөглөж санал хүсэлтээ илгээнэ үү.</p>
+      <form id="feedback-form" novalidate>
+        <div class="form-field">
+          <label class="form-label" for="feedback-name">Овог нэр</label>
+          <input class="form-input" type="text" id="feedback-name" name="name" autocomplete="name" aria-describedby="name-error">
+          <small class="field-error" id="name-error"></small>
+        </div>
+        <div class="form-field">
+          <label class="form-label" for="feedback-email">Цахим шуудан</label>
+          <input class="form-input" type="email" id="feedback-email" name="email" autocomplete="email" aria-describedby="email-error">
+          <small class="field-error" id="email-error"></small>
+        </div>
+        <div class="form-field">
+          <label class="form-label" for="feedback-password">Нууц үг</label>
+          <input class="form-input" type="password" id="feedback-password" name="password" autocomplete="new-password" aria-describedby="password-error">
+          <small class="field-error" id="password-error"></small>
+        </div>
+        <div class="form-field">
+          <label class="form-label" for="feedback-message">Санал хүсэлт</label>
+          <textarea class="form-input" id="feedback-message" name="message" rows="5" placeholder="Санал хүсэлтээ 10–500 тэмдэгтээр бичнэ үү." aria-describedby="message-error"></textarea>
+          <small class="field-error" id="message-error"></small>
+        </div>
+        <div class="actions">
+          <button type="submit" class="btn btn-primary">Илгээх</button>
+          <button type="reset" class="btn btn-secondary">Арилгах</button>
+        </div>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
 
   <footer class="page-footer">
     <p>© 2026 · Веб зохиомж · Лаборатори 06</p>
